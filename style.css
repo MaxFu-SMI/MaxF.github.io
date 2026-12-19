@@ -123,3 +123,18 @@ footer p { margin: 0; }
   .skills { grid-template-columns: 1fr; gap: 2px; }
   .skills dd { margin-bottom: 10px; }
 }
+
+/* Plumeria page */
+.note-page { max-width: 760px; }
+.letter {
+  background: var(--paper-2); border: 1px solid var(--ink); box-shadow: 4px 4px 0 var(--ink);
+  padding: 28px 30px; font-size: 18px; margin-top: 8px;
+}
+.letter p { margin: 0; }
+.doc-frame {
+  margin-top: 36px; background: var(--paper-2); border: 1px solid var(--ink);
+  aspect-ratio: 8.5 / 11; max-height: 1100px; width: 100%;
+}
+.doc-frame object { width: 100%; height: 100%; display: block; }
+.doc-fallback { padding: 24px; display: grid; place-items: center; height: 100%; text-align: center; color: var(--muted); }
+.doc-link { margin-top: 14px; font-weight: 600; }

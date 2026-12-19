@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Max Fu | For Plumeria Studios</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <a class="brand" href="index.html">Max Fu</a>
+    <nav>
+      <a href="index.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="plumeria.html" aria-current="page">For Plumeria</a>
+    </nav>
+  </header>
+
+  <main class="note-page">
+
+    <div class="resume-head">
+      <h1>For Plumeria Studios</h1>
+    </div>
+
+    <section>
+      <div class="letter">
+        <p>
+          Hi Plumeria Studios, I realize that there wasn&rsquo;t a space for me to attach any examples of how I
+          document or organize my design process, so I&rsquo;ve made a page here for you to take a look at a sample
+          weapon design document I made. Sorry and thanks for reading.
+        </p>
+      </div>
+
+      <!-- Put your PDF in the "docs" folder and name it weapon-design-doc.pdf
+           (or change both links below to match your file name). -->
+      <div class="doc-frame">
+        <object data="docs/weapon-design-doc.pdf" type="application/pdf" aria-label="Sample weapon design document">
+          <div class="doc-fallback">
+            <p>Your browser can&rsquo;t show the PDF here. <a href="docs/weapon-design-doc.pdf">Open the weapon design document</a>.</p>
+          </div>
+        </object>
+      </div>
+      <p class="doc-link"><a href="docs/weapon-design-doc.pdf" target="_blank" rel="noopener">Open the PDF in a new tab &rarr;</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Max Fu</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
